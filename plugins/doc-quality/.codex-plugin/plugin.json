@@ -1,0 +1,22 @@
+{
+  "name": "doc-quality",
+  "version": "0.1.0",
+  "description": "すべての文書に適用する品質基準。文書を書く、書き直す、校正する、レビューするときに使う。",
+  "author": {
+    "name": "theoden9014"
+  },
+  "keywords": ["documentation", "writing", "review", "proofreading"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Doc Quality",
+    "shortDescription": "文書の執筆・校正・レビューの品質基準",
+    "longDescription": "事実と創作の区別、正式な用語の使用、分類軸の直交性、論理の中間項、簡潔さ、文体などの原則と、校正の手順を定めたスキル。文書の作成・書き直し・校正・レビュー・要約・翻訳・転記のときに適用する。",
+    "developerName": "theoden9014",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "この文書を doc-quality の基準で校正して",
+      "この設計書を doc-quality の観点でレビューして"
+    ]
+  }
+}

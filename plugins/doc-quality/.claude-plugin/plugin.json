@@ -1,0 +1,10 @@
+{
+  "name": "doc-quality",
+  "description": "すべての文書に適用する品質基準。文書を書く、書き直す、校正する、レビューするときに使う。",
+  "version": "0.1.0",
+  "author": {
+    "name": "theoden9014"
+  },
+  "repository": "https://github.com/theoden9014/ai-plugins",
+  "keywords": ["documentation", "writing", "review", "proofreading"]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-plugins",
+  "description": "theoden9014 の Claude Code / Codex 共用プラグイン集",
+  "owner": {
+    "name": "theoden9014"
+  },
+  "plugins": [
+    {
+      "name": "doc-quality",
+      "description": "すべての文書に適用する品質基準。文書を書く、書き直す、校正する、レビューするときに使う。",
+      "source": "./plugins/doc-quality",
+      "category": "productivity"
+    }
+  ]
+}
